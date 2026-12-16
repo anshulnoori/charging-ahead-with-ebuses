@@ -14,8 +14,9 @@ metadata:
    then subtract), which replacement rates to graph, and which years to cover.
 3. **Manufacturing and lifecycle emissions:** who finds the published values for building a
    diesel bus, an electric bus, and its battery.
-4. **AI citation format:** get it from Canvas. Do not invent one.
-5. **Due date:** not recorded yet.
+4. **Due date:** not recorded yet.
+
+The AI citation format was settled on 2026-12-16; see [[ai-citation-format]].
 
 **Data to check:**
 

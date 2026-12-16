@@ -24,4 +24,4 @@ rules below come from that feedback:
   model against hand calculations.
 
 **Why:** these are the teacher's grading criteria, and missing AI citations cost the most points.
-**How to apply:** use them for all report work. Related: [[team-workflow-rules]].
+**How to apply:** use them for all report work. The citation format is in [[ai-citation-format]]. Related: [[team-workflow-rules]].
