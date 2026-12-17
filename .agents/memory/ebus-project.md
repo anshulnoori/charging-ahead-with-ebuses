@@ -9,10 +9,9 @@ MAT690 group project started 2026-12-14: HiMCM 2023 Problem B, "Charging Ahead w
 The team considered Problem A (dandelions) and picked Problem B. That is why the repo was first
 named `dandelions`.
 
-- **Cities (as of 2026-12-16):** main city **Chattanooga** (CARTA, TVA grid), compared with
-  **Salt Lake City** (UTA). The third city for Q3 is undecided; Los Angeles appears only in
-  Han's earlier notes and was not chosen. Toledo was the first main
-  city, and Salt Lake City was the main city for a short time; both were dropped. Reno and
+- **Cities (as of 2026-12-17):** main city **Chattanooga** (CARTA, TVA grid), compared with
+  **Salt Lake City** (UTA). The team confirmed **Los Angeles** (LA Metro) as the third city on
+  2026-12-17. Toledo was the first main city, and Salt Lake City was the main city for a short time; both were dropped. Reno and
   Jacksonville were considered and dropped. See [[data-sources]] for fleet numbers.
 - **All-electric target: 2037** (team decision, 2026-12-16). The problem says "no later than
   2033", so 2037 is later than the problem asks. The reason for 2037 is not recorded yet.

@@ -19,8 +19,8 @@ the decision table in section 4 of the Google Doc's "Team Plan (latest, Dec 16)"
    kWh for each power source has not been found yet; it is needed only if the team chooses
    lifecycle grid factors.
 4. **Due date:** not recorded yet.
-5. **Third city for Q3:** undecided.
 
+The third city was settled on 2026-12-17: Los Angeles (LA Metro), as the team decided.
 The AI citation format was settled on 2026-12-16: follow the Need for Bees report.
 
 **Data to check:**
